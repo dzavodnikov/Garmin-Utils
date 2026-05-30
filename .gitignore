@@ -3,3 +3,6 @@
 
 # Save gitignore.
 !/.gitignore
+
+# Ignore private data
+data/*
